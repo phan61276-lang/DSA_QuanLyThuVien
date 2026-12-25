@@ -3,9 +3,9 @@
 - Nhóm 13
 - Đề tài 1: Quản Lý Thư Viện
 - Thành viên:
-  - 25133023 - Phan Vinh Hiển
-  - 25133037 - Đặng Khánh Linh
-  - 25133060 - Trần Văn Bá Quyền
+  - 25133023 - Phan Vinh Hiển |
+  - 25133037 - Đặng Khánh Linh |
+  - 25133060 - Trần Văn Bá Quyền |
 
 
 Ứng dụng console Java cài đặt các cấu trúc dữ liệu cốt lõi phục vụ quản lý thư viện quy mô lớn (hàng chục nghìn đầu sách), đọc/ghi tự động bằng file CSV (UTF-8), mượn/trả theo phiếu `PM-x` và thống kê Top 10 sách được mượn nhiều nhất.
