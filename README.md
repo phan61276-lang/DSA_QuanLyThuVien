@@ -61,7 +61,7 @@ DoAnCuoiKiDSA/
 - **`data/loans.csv`**: lưu danh sách phiếu mượn/trả `PM-x` (tự nạp lại khi mở, đồng bộ lại tồn kho `availableCopies` để tránh trừ hai lần và tiếp nối số thứ tự mã phiếu `PM-x`).
   ```csv
   recordId,memberId,memberName,bookId,bookTitle,borrowDate,dueDate,returnDate,status
-  PM-1,222,hienn,UTE88,Lập trình Java nâng cao (Tập 3),25/12/2026,24/04/2027,,BORROWED
+  PM-1,25133037,Dang Khanh Linh,UTE1,Toán 1,25/11/2026,25/03/2027,,BORROWED
   ```
 - **`data/books_sample.csv`**: file mẫu 3 đầu sách (`UTE11`–`UTE13`) dùng để kiểm thử chức năng nhập thêm/cộng dồn từ CSV ở Case 10.
 - **`data/books_export.csv` / `data/loans_export.csv`**: file báo cáo xuất ra khi chạy Case 10.
