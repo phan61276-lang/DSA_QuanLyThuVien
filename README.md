@@ -36,7 +36,9 @@ DoAnCuoiKiDSA/
 │   ├── loans.csv                     # Danh sách phiếu mượn/trả (tự nạp khi mở & tự lưu khi đổi)
 │   └── books_sample.csv              # File mẫu 3 đầu sách (UTE11–UTE13) để thử chức năng nhập CSV (Case 10)
 ├── report/
-│   └── BAO_CAO_DO_AN.docx            # Báo cáo đồ án cuối kỳ (định dạng Word, đủ 6 mục)
+│   ├── BAO_CAO_DO_AN.docx            # Báo cáo đồ án cuối kỳ (định dạng Word, đủ 6 mục)
+│   ├── BAO_CAO_DO_AN.pptx
+│   └── ĐỊNH HƯỚNG HỆ THỐNG QUẢN LÝ THƯ VIỆN.docx
 ├── bin/                              # Thư mục chứa file biên dịch (.class)
 └── README.md
 ```
