@@ -1,0 +1,8 @@
+recordId,memberId,memberName,bookId,bookTitle,borrowDate,dueDate,returnDate,status
+PM-1,25133037,Dang Khanh Linh,UTE1,Toán 1,25/11/2026,25/03/2027,,BORROWED
+PM-2,25133038,Nguyen Van A,UTE2,Toán 2,25/11/2026,25/03/2027,25/12/2026,RETURNED
+PM-3,25133039,Tran Thi B,UTE6,Cấu trúc dữ liệu và giải thuật,25/11/2026,25/03/2027,,BORROWED
+PM-4,25133040,Le Van C,UTE7,Lập trình Java cơ bản,25/11/2026,25/03/2027,25/12/2026,RETURNED
+PM-5,25133037,Dang Khanh Linh,UTE10,Cơ sở dữ liệu,25/11/2026,25/03/2027,,BORROWED
+PM-6,25133037,Dang Khanh Linh,UTE123,Toán 3 (Tập 4),25/12/2026,24/04/2027,25/12/2026,RETURNED
+PM-7,25133037,Dang Khanh Linh,UTE95,Ky thuat phan mem (Tap 3),25/12/2026,24/04/2027,,BORROWED

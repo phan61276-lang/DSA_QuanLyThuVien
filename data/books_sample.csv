@@ -1,0 +1,4 @@
+bookId,title,author,publishYear,availableCopies,totalCopies,borrowCount
+UTE5,Toán cao cấp 2,Michael Goodrich,2018,7,9,15
+UTE6,Cấu trúc dữ liệu và giải thuật,Đỗ Lan I,2005,6,7,7
+UTE7,Lập trình Java cơ bản,Đỗ Lan I,2009,5,8,2
